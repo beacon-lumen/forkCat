@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "abf870b7fcdbc51a",
-  "mutation_count": 168,
+  "dna_hash": "0affdcadda3e509b",
+  "mutation_count": 169,
   "birth_timestamp": 808311,
   "traits": {
     "body_color": {
@@ -21,9 +21,9 @@
       "gene_sequence": "f9a6847e"
     },
     "pattern": {
-      "value": "void",
+      "value": "cosmic_dust",
       "rarity": "legendary",
-      "gene_sequence": "1f81bd00"
+      "gene_sequence": "f30a0645"
     },
     "background": {
       "value": "blue_sky",
