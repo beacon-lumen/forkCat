@@ -1,9 +1,9 @@
 {
-  "dna_hash": "0affdcadda3e509b",
+  "dna_hash": "57250e70d89a14e1",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 169,
-  "rarity_score": 61.66666666666667,
+  "mutation_count": 170,
+  "rarity_score": 56.666666666666664,
   "parent_id": null,
   "traits": {
     "body_color": {
@@ -15,8 +15,8 @@
       "rarity": "common"
     },
     "accessory": {
-      "value": "horns",
-      "rarity": "rare"
+      "value": "headphones",
+      "rarity": "uncommon"
     },
     "pattern": {
       "value": "cosmic_dust",
@@ -31,5 +31,5 @@
       "rarity": "legendary"
     }
   },
-  "last_updated": "2026-12-02T19:18:05.131031"
+  "last_updated": "2026-12-03T22:56:21.172389"
 }
