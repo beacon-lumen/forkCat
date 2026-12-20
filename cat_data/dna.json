@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "9824e59951401916",
-  "mutation_count": 182,
+  "dna_hash": "c0e61ef80d6f4db1",
+  "mutation_count": 184,
   "birth_timestamp": 808311,
   "traits": {
     "body_color": {
@@ -16,14 +16,14 @@
       "gene_sequence": "374db983"
     },
     "accessory": {
-      "value": "monocle",
+      "value": "sunglasses",
       "rarity": "uncommon",
-      "gene_sequence": "4b7e2599"
+      "gene_sequence": "128d27c9"
     },
     "pattern": {
-      "value": "quantum",
+      "value": "cosmic_dust",
       "rarity": "legendary",
-      "gene_sequence": "bda652b7"
+      "gene_sequence": "f30a0645"
     },
     "background": {
       "value": "sunset",
